@@ -16,10 +16,10 @@
 
 ```
 ◈ ENTITY IDENTIFIED ─────────────────────────────────────────────────
-  DESIGNATION  │  Md Zohaer  ·  alias  ReaperMz
-  CLASS        │  Entrepreneur  ·  Systems Builder
-  STATUS       │  ██████████  ONLINE  ·  Open to ambitious projects
-  LOCATION     │  Earth  ·  Digital
+  DESIGNATION  │  Md Zohaer  ·  alias  ReaperMz                 
+        CLASS        │  Entrepreneur  ·  Systems Builder                    
+       STATUS       │  ██████████  ONLINE  ·  Open to ambitious projects  
+     LOCATION     │  Earth  ·  Digital                                
 ──────────────────────────────────────────────────────────────────────
 ```
 
@@ -96,6 +96,10 @@
 
 <div align="center">
 
+<a href="https://zohaer.fyi">
+  <img src="https://img.shields.io/badge/Portfolio-Md_Zohaer-c8a84b?style=flat-square&labelColor=0d1117" />
+</a>
+&nbsp;
 <a href="mailto:zohaer.anfaz@gmail.com">
   <img src="https://img.shields.io/badge/Email-zohaer.anfaz%40gmail.com-c8a84b?style=flat-square&logo=gmail&logoColor=050505&labelColor=0d1117" />
 </a>
